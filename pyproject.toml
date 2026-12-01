@@ -54,7 +54,7 @@ docs = [
     "sphinx-copybutton>=0.5.2,<0.6",
 ]
 debug = [
-    "ipdb>=0.13.9",
+    "ipdb>=0.13.13",
     "line_profiler>=3.5.1",
 ]
 # --- Build backend (hatchling + hatch-vcs) -------------------------------------
